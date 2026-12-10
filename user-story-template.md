@@ -1,6 +1,7 @@
 # Port User Story Template
 
 Use this template to draft and refine your user stories. Keep your answers concise and specific, with numbers wherever possible. If you prefer a spreadsheet, feel free to turn each section into a column. A completed example is at the bottom.
+
 ---
 
 ## 1. The user story
